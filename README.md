@@ -140,6 +140,7 @@ plt.ylabel("Number of Wine Samples")
 
 plt.show()
 ```
+<img width="695" height="470" alt="image" src="https://github.com/user-attachments/assets/db2b83fa-2701-449e-ba7a-a1d2a48a4112" />
 
 The count plot provides a clear picture of the distribution of wine quality scores. It helps identify which quality categories are most common and whether the dataset contains a balanced representation of different quality levels.
 
@@ -160,6 +161,7 @@ plt.ylabel("Frequency")
 
 plt.show()
 ```
+<img width="695" height="470" alt="image" src="https://github.com/user-attachments/assets/ba7a3c59-081d-4326-ba40-68091f4ea7b0" />
 
 The histogram displays the frequency of different alcohol levels. The additional density curve provides a smoother representation of the distribution.
 
@@ -184,6 +186,7 @@ plt.ylabel("Alcohol Content")
 
 plt.show()
 ```
+<img width="687" height="470" alt="image" src="https://github.com/user-attachments/assets/a370dea4-17a0-4cde-b58b-313a597bc46b" />
 
 The box plot compares the distribution of alcohol content across different quality scores. It displays the median, quartiles and potential extreme observations for each category.
 
@@ -207,6 +210,7 @@ plt.title("Wine Quality Correlation Heatmap")
 
 plt.show()
 ```
+<img width="1024" height="798" alt="image" src="https://github.com/user-attachments/assets/40899de2-6d65-496e-9026-b0e576384e6f" />
 
 The heatmap represents correlation coefficients through different colours. Values closer to positive one indicate a stronger positive linear relationship, while values closer to negative one indicate a stronger negative linear relationship. Values near zero indicate a weaker linear association.
 
@@ -233,6 +237,7 @@ plt.ylabel("Volatile Acidity")
 
 plt.show()
 ```
+<img width="691" height="470" alt="image" src="https://github.com/user-attachments/assets/b45de1dc-c9ca-4cc7-be35-98b2f1134b9e" />
 
 The box plot helps compare volatile acidity across different quality scores. It makes it possible to observe differences in median values, variation and potential outliers.
 
@@ -398,6 +403,7 @@ plt.title(
 
 plt.show()
 ```
+<img width="587" height="455" alt="image" src="https://github.com/user-attachments/assets/4203ff0c-109c-42ca-a906-53d9a6109367" />
 
 The confusion matrix separates predictions into four possible outcomes: correctly identified average/low-quality samples, correctly identified good-quality samples, average/low-quality samples incorrectly predicted as good, and good-quality samples incorrectly predicted as average/low.
 
@@ -445,6 +451,7 @@ plt.ylabel("Wine Characteristics")
 
 plt.show()
 ```
+<img width="954" height="547" alt="image" src="https://github.com/user-attachments/assets/165cc66f-175c-43bb-a23a-8d16da55cbca" />
 
 This graph makes it easier to identify which variables the model relied on most when making predictions. It can help direct attention towards characteristics that may be particularly useful for understanding differences between the two wine quality categories.
 
